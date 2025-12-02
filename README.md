@@ -1,5 +1,5 @@
 🛒 FMCG Operations Dashboard
-📊 Inventory | Procurement | Sales | Store Performance
+* 📊 Overview | Inventory & Procurement
 
 This project is a Power BI–based FMCG Operations Dashboard designed to monitor and analyze key metrics across procurement, inventory, store operations, and sales. It provides a complete end-to-end view for decision-makers to track performance, detect issues, and drive operational efficiency.
 
