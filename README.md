@@ -36,11 +36,11 @@ This project is a Power BI–based FMCG Operations Dashboard designed to monitor
 - Fully automated and refreshable Power BI model
 
 📂 Tech Stack
-Component	 -    Technology Used
-Dashboard	 -    Power BI
-Data Source	-   CSV/Excel 
-Data Modeling	- Power Query + DAX
-Visualization	- Power BI Visuals, DAX-based KPIs
+* Component	 -    Technology Used
+* Dashboard	 -    Power BI
+* Data Source	-   CSV/Excel 
+* Data Modeling	- Power Query + DAX
+* Visualization	- Power BI Visuals, DAX-based KPIs
 
 Dashboard Link - https://app.powerbi.com/view?r=eyJrIjoiYWExNzBjNjktZTBhZS00ZmVlLTlmYzYtMzgyYWUzYjBlMmQ1IiwidCI6IjVkZmE4YmEwLWJhZjgtNDkwNi1hYjNmLWNjMmYyMThhYWE1YSIsImMiOjF9
 
